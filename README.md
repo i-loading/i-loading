@@ -1,6 +1,6 @@
 # Ivan Sediakin
 
-Frontend developer (junior) based in Copenhagen, Denmark. Currently going through the **HackYourFuture Denmark** program — HTML/CSS → Git → JavaScript fundamentals → web architecture → databases — and building on React from there.
+Frontend expanding to Full Stack developer based in Copenhagen, Denmark. Currently going through the **HackYourFuture Denmark** program — HTML/CSS → Git → JavaScript fundamentals → web architecture → databases — and building on React from there.
 
 ## Stack
 - **Daily:** JavaScript (ES6+), React, HTML/CSS, Git
